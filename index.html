@@ -614,7 +614,7 @@ const I18N = {
     tag4:'CAMERA & WEATHER', ft4:'Multi-Camera & Wind', fd4:'Pilot view, close chase, and FPV camera modes with adjustable wind simulation.',
     sysT:'System Requirements', sysSub:'Recommended hardware for smooth 60+ FPS flight',
     minT:'Minimum Specs', recT:'Recommended Specs (60+ FPS)',
-    licBadge:'LIFETIME MULTI-LICENSE', oldPrice:'$35', priceVal:'$25',
+    licBadge:'LIFETIME MULTI-LICENSE', oldPrice:'₺1.000', priceVal:'₺750',
     licDesc:'All helicopters, all fields, one-time payment, and free future updates.', licBtn:'Purchase License',
     demoPill:'FREE DEMO MODE INCLUDED · NO ACCOUNT REQUIRED', dlTitle:'Download FlighTR Launcher',
     dlDesc:'Download the Windows Launcher to install the simulator, sign in, or fly a free 5-minute demo with the <strong>SAB Goblin RAW 700</strong> without a license.',
@@ -635,6 +635,21 @@ const I18N = {
     btnReset:'Reset Device Lock (HWID)', btnOut:'Log Out'
   }
 };
+
+async function updateEnPrices(){
+  if (LANG !== 'en') return;
+  try {
+    const r = await fetch('https://open.er-api.com/v6/latest/TRY');
+    const d = await r.json();
+    const usd = d && d.rates && d.rates.USD;
+    if (!usd) return;
+    const oldEl = document.querySelector('[data-i18n="oldPrice"]');
+    const newEl = document.querySelector('[data-i18n="priceVal"]');
+    if (oldEl) oldEl.innerHTML = '$' + (1000 * usd).toFixed(2);
+    if (newEl) newEl.innerHTML = '$' + (750 * usd).toFixed(2);
+  } catch(e) {}
+}
+
 function setLang(l){
   LANG = (l === 'en') ? 'en' : 'tr';
   localStorage.setItem('ftr_web_lang', LANG);
@@ -647,6 +662,7 @@ function setLang(l){
     if (dict[k] !== undefined) el.innerHTML = dict[k];
   });
   document.documentElement.lang = LANG;
+  if (LANG === 'en') updateEnPrices();
 }
 setLang(LANG);
 </script>
