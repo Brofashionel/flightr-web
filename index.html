@@ -1572,7 +1572,7 @@ const MODELS = [
       document.getElementById('msRadius').textContent = m.radius;
       document.getElementById('msRpm').textContent = `${m.rpm} RPM`;
       document.getElementById('msBrand').textContent = m.brand;
-      document.getElementById('msPhotoNote').textContent =
+      document.getElementById('msPhotoNote').innerHTML =
         lang === 'tr' ? `Gerçek fotoğraf yolu: ${m.img}` : `<img src="${m.img}" alt="${m.name}" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;display:block;margin-top:6px;">`;
 
       const [ag, st, pw, rs] = m.stats;
@@ -1939,6 +1939,37 @@ specObs.observe(document.body, { childList: true, subtree: true, characterData: 
       setTimeout(syncLatestVersion, 120);
     }
   });
+})();
+</script>
+
+
+<script>
+(function() {
+  function unescapeModalImgs() {
+    const modal = document.getElementById('specModal');
+    if (!modal) return;
+    // Hem normal <img ...> metnini hem de &lt;img ...&gt; metnini yakala
+    const walker = document.createTreeWalker(modal, NodeFilter.SHOW_TEXT, null, false);
+    const hits = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      const v = node.nodeValue || '';
+      if (/<img\b/i.test(v) || /&lt;img\b/i.test(v)) {
+        hits.push(node);
+      }
+    }
+    hits.forEach(t => {
+      const raw = t.nodeValue.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"');
+      const wrap = document.createElement('div');
+      wrap.innerHTML = raw.trim();
+      t.parentNode.replaceChild(wrap, t);
+    });
+  }
+
+  // Modal açıldığında ve dil değiştiğinde hemen çalıştır
+  const obs = new MutationObserver(() => unescapeModalImgs());
+  obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+  document.addEventListener('click', () => setTimeout(unescapeModalImgs, 50));
 })();
 </script>
 
