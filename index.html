@@ -455,7 +455,7 @@
     }
 
     /* =====================================================================
-       3. INTERACTIVE 3D HANGAR (15 MODELS + DUAL FILTERS)
+       3. INTERACTIVE 3D HANGAR (18 MODELS + DUAL FILTERS)
        ===================================================================== */
     .filters-wrap {
       display: flex;
@@ -1174,7 +1174,7 @@ img, video, iframe {
             <div class="stat-lbl" data-i18n="st2">Akıcı 3D Fizik</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val" data-i18n="st3Val">15 Model</div>
+            <div class="stat-val" data-i18n="st3Val">18 Model</div>
             <div class="stat-lbl" data-i18n="st3">200 / 280 / 400 / 550 / 700 Sınıfı</div>
           </div>
           <div class="stat-card">
@@ -1190,7 +1190,7 @@ img, video, iframe {
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow" data-i18n="hangarEye">FİLO &amp; HANGAR</span>
-          <h2 data-i18n="hangarTitle">15 Profesyonel 3D Model</h2>
+          <h2 data-i18n="hangarTitle">18 Profesyonel 3D Model</h2>
           <p data-i18n="hangarDesc">Sınıf veya üreticiye göre filtreleyin. Detaylı teknik şartname ve uçuş karakteristiği için herhangi bir karta tıklayın.</p>
         </div>
 
@@ -1209,6 +1209,7 @@ img, video, iframe {
             <button class="filter-btn active" onclick="setBrandFilter(this, 'all')" data-i18n="fAll">Tümü</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'SAB Goblin')">SAB Goblin</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'XLPower')">XLPower</button>
+            <button class="filter-btn" onclick="setBrandFilter(this, 'Align')">Align</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'Goosky')">Goosky</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'OMPHobby')">OMPHobby</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'Tron')">Tron</button>
@@ -1328,7 +1329,7 @@ img, video, iframe {
             <li data-i18n="cl1"><strong>SAB Goblin Fireball 280</strong> hangara eklendi — 0.89 kg kalkış ağırlığı, 0.313m ana rotor yarıçapı, 3000–4200 RPM ve kuyruk rotoru eksen hizalaması tamamlandı.</li>
             <li data-i18n="cl2"><strong>Goosky S2</strong> ve <strong>OMPHobby M2</strong> modelleri 200 sınıfı uçuş fiziğine taşındı ve kolektif/kuyruk tepkileri optimize edildi.</li>
             <li data-i18n="cl3"><strong>XLPower Nimbus 550</strong>, <strong>SAB Goblin Kraken Nitro</strong> ve <strong>Tron 5.5</strong> hangar filosuna dahil edildi.</li>
-            <li data-i18n="cl4">Toplam hangar sayısı <strong>15 Model</strong> olarak güncellendi ve <strong>280 Sınıfı</strong> filtresi eklendi.</li>
+            <li data-i18n="cl4">Toplam hangar sayısı <strong>18 Model</strong> olarak güncellendi ve <strong>280 Sınıfı</strong> filtresi eklendi.</li>
           </ul>
         </div>
       </div>
@@ -1408,9 +1409,9 @@ img, video, iframe {
 
   <script>
     // =====================================================================
-    // 1. ALL 15 MODELS DATABASE
+    // 1. ALL 18 MODELS DATABASE
     // =====================================================================
-    const MODEL_IMGS = {'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'M2': 'omphobby-m2.jpg'};
+    const MODEL_IMGS = {'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'M2': 'omphobby-m2.jpg', 'Airwolf 700': 'airwolf700.jpg', 'T-Rex 700XN': 'trex700xn.jpg', 'T-Rex 700X': 'trex700x.jpg', 'T-Rex 450L': 'trex450l.jpg'};
 function getModelImg(n){for(const [k,v] of Object.entries(MODEL_IMGS)){if(n.includes(k))return "./images/"+v;}return "./images/hero.webp";}
 const MODELS = [
       { cls: '280', brand: 'SAB Goblin', name: 'SAB Goblin Fireball 280', mass: '0.89 kg', radius: '0.313 m', rpm: '3000–4200', img: 'images/fireball-280.jpg', isNew: true, stats: [96, 78, 95, 98], tr: 'Direct-drive 280 sınıfı ekstrem 3D roketi.', en: 'Direct-drive 280-class extreme 3D rocket.' },
@@ -1426,7 +1427,11 @@ const MODELS = [
       { cls: '700', brand: 'OMPHobby', name: 'OMPHobby M7R', mass: '4.90 kg', radius: '0.775 m', rpm: '1900–2350', img: 'images/m7r.jpg', stats: [96, 85, 95, 95], tr: 'Yarış ve ekstrem 3D için özel ayar.', en: 'Factory-tuned for competition & extreme 3D.' },
       { cls: '400', brand: 'OMPHobby', name: 'OMPHobby M4', mass: '1.55 kg', radius: '0.425 m', rpm: '2400–3200', img: 'images/m4.jpg', stats: [93, 82, 91, 93], tr: '400 sınıfı kompakt ve güçlü 3D makine.', en: 'Compact and punchy 400-class 3D heli.' },
       { cls: '200', brand: 'OMPHobby', name: 'OMPHobby M2', mass: '0.34 kg', radius: '0.205 m', rpm: '3000–4600', img: 'images/omphobby-m2.jpg', isNew: true, stats: [92, 76, 88, 96], tr: 'Her yerde ekstrem 3D antrenman.', en: 'Extreme 3D practice anywhere.' },
-      { cls: '550', brand: 'Tron', name: 'Tron 5.5', mass: '3.35 kg', radius: '0.623 m', rpm: '2000–2500', img: 'images/tron-55.jpg', isNew: true, stats: [95, 84, 94, 93], tr: 'Hafif şasi ve yüksek devir stabilitesi.', en: 'Featherlight frame & high-RPM authority.' }
+      { cls: '550', brand: 'Tron', name: 'Tron 5.5', mass: '3.35 kg', radius: '0.623 m', rpm: '2000–2500', img: 'images/tron-55.jpg', isNew: true, stats: [95, 84, 94, 93], tr: 'Hafif şasi ve yüksek devir stabilitesi.', en: 'Featherlight frame & high-RPM authority.' },
+      { cls: '700', brand: 'Align', name: 'Align Airwolf 700', mass: '7.60 kg', radius: '0.783 m', rpm: '1100–2480', img: 'images/airwolf700.jpg', isNew: true, stats: [78, 96, 80, 74], tr: 'Ağır gövdeli, pürüzsüz scale 700 sınıfı efsane.', en: 'Heavy fuselage, smooth scale 700-class legend.' },
+      { cls: '700', brand: 'Align', name: 'Align T-Rex 700X', mass: '5.35 kg', radius: '0.785 m', rpm: '1850–2300', img: 'images/trex700x.jpg', isNew: true, stats: [93, 87, 92, 91], tr: 'Klasik 700 sınıfı güçlü elektrikli 3D platformu.', en: 'Classic 700-class electric 3D powerhouse.' },
+      { cls: '700', brand: 'Align', name: 'Align T-Rex 700XN', mass: '5.45 kg', radius: '0.785 m', rpm: '1800–2200', img: 'images/trex700xn.jpg', isNew: true, stats: [90, 89, 89, 87], tr: 'Nitro karakterli 700 sınıfı akrobasi makinesi.', en: 'Nitro-powered 700-class aerobatic machine.' },
+      { cls: '400', brand: 'Align', name: 'Align T-Rex 450L', mass: '1.15 kg', radius: '0.398 m', rpm: '2600–3500', img: 'images/trex450l.jpg', isNew: true, stats: [91, 80, 89, 93], tr: 'Çevik ve dengeli 450L eğitim & 3D modeli.', en: 'Agile and balanced 450L trainer & 3D model.' }
     ];
 
     const HELI_SVG = "";
@@ -1441,8 +1446,8 @@ const MODELS = [
         heroTitle: 'Gerçekçi 3D Helikopter<br/>Fiziğiyle Sınırsız Uçuş',
         heroSub: 'Mikro 200 sınıfından 700 yarış makinelerine kadar 15 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.',
         ctaLauncher: 'Launcher İndir', ctaVideo: '▶ Demo Videoyu İzle',
-        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '15 Model', st3: '200 / 280 / 400 / 550 / 700 Sınıfı', st4: 'Tüm RC Kumandalar',
-        hangarEye: 'FİLO & HANGAR', hangarTitle: '15 Profesyonel 3D Model',
+        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '18 Model', st3: '200 / 280 / 400 / 550 / 700 Sınıfı', st4: 'Tüm RC Kumandalar',
+        hangarEye: 'FİLO & HANGAR', hangarTitle: '18 Profesyonel 3D Model',
         hangarDesc: 'Sınıf veya üreticiye göre filtreleyin. Detaylı teknik şartname ve uçuş karakteristiği için herhangi bir karta tıklayın.',
         lblClsFilter: 'Sınıf:', lblBrandFilter: 'Marka:', fAll: 'Tümü',
         techEye: 'MÜHENDİSLİK & TEKNOLOJİ', techTitle: 'Gerçek Sahadaki Hissi<br/>Ekrana Taşıyan Mimari',
@@ -1458,7 +1463,7 @@ const MODELS = [
         cl1: '<strong>SAB Goblin Fireball 280</strong> hangara eklendi — 0.89 kg kalkış ağırlığı, 0.313m ana rotor yarıçapı, 3000–4200 RPM ve kuyruk rotoru eksen hizalaması tamamlandı.',
         cl2: '<strong>Goosky S2</strong> ve <strong>OMPHobby M2</strong> modelleri 200 sınıfı uçuş fiziğine taşındı ve kolektif/kuyruk tepkileri optimize edildi.',
         cl3: '<strong>XLPower Nimbus 550</strong>, <strong>SAB Goblin Kraken Nitro</strong> ve <strong>Tron 5.5</strong> hangar filosuna dahil edildi.',
-        cl4: 'Toplam hangar sayısı <strong>15 Model</strong> olarak güncellendi ve <strong>280 Sınıfı</strong> filtresi eklendi.',
+        cl4: 'Toplam hangar sayısı <strong>18 Model</strong> olarak güncellendi ve <strong>280 Sınıfı</strong> filtresi eklendi.',
         footTag: 'Yeni Nesil 3D RC Helikopter Simülatörü · v1.4.6',
         lblMass: 'Ağırlık', lblRadius: 'Ana Rotor Yarıçapı', lblRpm: 'Önerilen RPM', lblBrand: 'Üretici',
         cAgility: '3D Çeviklik', cStab: 'Denge & Stabilite', cPtw: 'Güç / Ağırlık', cResp: 'Devir Tepkisi',
@@ -1470,8 +1475,8 @@ const MODELS = [
         heroTitle: 'Limitless Flight With<br/>Realistic 3D Heli Physics',
         heroSub: '15 precision-modeled aircraft from nimble 200 micros to 700 competition machines, 360° panoramic fields, and plug-and-play USB RC transmitter support.',
         ctaLauncher: 'Download Launcher', ctaVideo: '▶ Watch Demo Video',
-        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '15 Models', st3: '200 / 280 / 400 / 550 / 700 Class', st4: 'All RC Transmitters',
-        hangarEye: 'FLEET & HANGAR', hangarTitle: '15 Professional 3D Models',
+        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '18 Models', st3: '200 / 280 / 400 / 550 / 700 Class', st4: 'All RC Transmitters',
+        hangarEye: 'FLEET & HANGAR', hangarTitle: '18 Professional 3D Models',
         hangarDesc: 'Filter by class or manufacturer. Click any card for full technical specifications and flight characteristics.',
         lblClsFilter: 'Class:', lblBrandFilter: 'Brand:', fAll: 'All',
         techEye: 'ENGINEERING & TECH', techTitle: 'Built To Deliver Real<br/>Flying Field Feel',
@@ -1487,7 +1492,7 @@ const MODELS = [
         cl1: 'Added <strong>SAB Goblin Fireball 280</strong> — 0.89 kg takeoff mass, 0.313m main rotor radius, 3000–4200 RPM, and aligned tail rotor axis.',
         cl2: 'Moved <strong>Goosky S2</strong> and <strong>OMPHobby M2</strong> to 200-class physics with refined collective and tail authority.',
         cl3: 'Added <strong>XLPower Nimbus 550</strong>, <strong>SAB Goblin Kraken Nitro</strong>, and <strong>Tron 5.5</strong> to the fleet.',
-        cl4: 'Updated hangar total to <strong>15 Models</strong> and introduced the <strong>280 Class</strong> filter.',
+        cl4: 'Updated hangar total to <strong>18 Models</strong> and introduced the <strong>280 Class</strong> filter.',
         footTag: 'Next-Gen 3D RC Helicopter Simulator · v1.4.6',
         lblMass: 'Mass', lblRadius: 'Main Rotor Radius', lblRpm: 'Recommended RPM', lblBrand: 'Manufacturer',
         cAgility: '3D Agility', cStab: 'Stability', cPtw: 'Power-to-Weight', cResp: 'Head Speed Response',
