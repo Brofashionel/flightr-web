@@ -1174,7 +1174,7 @@ img, video, iframe {
             <div class="stat-lbl" data-i18n="st2">Akıcı 3D Fizik</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val" data-i18n="st3Val">22 Model</div>
+            <div class="stat-val" data-i18n="st3Val">25 Model</div>
             <div class="stat-lbl" data-i18n="st3">200 / 280 / 400 / 550 / 700 Sınıfı</div>
           </div>
           <div class="stat-card">
@@ -1214,6 +1214,7 @@ img, video, iframe {
             <button class="filter-btn" onclick="setBrandFilter(this, 'OMPHobby')">OMPHobby</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'Tron')">Tron</button>
             <button class="filter-btn" onclick="setBrandFilter(this, 'Gaui')">Gaui</button>
+            <button class="filter-btn" onclick="setBrandFilter(this, 'Oxy Heli')">Oxy Heli</button>
           </div>
         </div>
 
@@ -1327,10 +1328,10 @@ img, video, iframe {
 
         <div id="tabLog" class="tab-panel">
           <ul class="timeline">
-            <li data-i18n="cl1"><strong>Align T-Rex 500 ESP</strong> hangara eklendi — 2.15 kg kalkış ağırlığı, 0.470m ana rotor yarıçapı ve 2200–2800 RPM.</li>
-            <li data-i18n="cl2"><strong>Gaui X7 Formula</strong>, <strong>Gaui R5</strong> ve <strong>Gaui X3</strong> modelleri hangar filosuna dahil edildi.</li>
-            <li data-i18n="cl3">Marka filtrelerine <strong>Gaui</strong> eklendi ve toplam hangar sayısı <strong>22 Model</strong> olarak güncellendi.</li>
-            <li data-i18n="cl4">Yeni eklenen 4 model için beyaz arka planlı stüdyo görselleri ve model kartları senkronize edildi.</li>
+            <li data-i18n="cl1"><strong>Oxy 3 Tareq</strong>, <strong>Oxy 4 Max</strong> ve <strong>Oxy 5 MEG</strong> hangara eklendi.</li>
+            <li data-i18n="cl2"><strong>Oxy Heli</strong> markası ve özel marka logosu (<code>oxyheli.svg</code>) sisteme dahil edildi.</li>
+            <li data-i18n="cl3">Marka filtrelerine <strong>Oxy Heli</strong> eklendi ve toplam hangar sayısı <strong>25 Model</strong> olarak güncellendi.</li>
+            <li data-i18n="cl4">Yeni eklenen 3 Oxy modeli için beyaz arka planlı 3D stüdyo görselleri ve detay kartları senkronize edildi.</li>
           </ul>
         </div>
       </div>
@@ -1412,7 +1413,7 @@ img, video, iframe {
     // =====================================================================
     // 1. ALL 22 MODELS DATABASE
     // =====================================================================
-    const MODEL_IMGS = {'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'M2': 'omphobby-m2.jpg', 'Airwolf 700': 'airwolf700.jpg', 'T-Rex 700XN': 'trex700xn.jpg', 'T-Rex 700X': 'trex700x.jpg', 'T-Rex 450L': 'trex450l.jpg', 'T-Rex 500 ESP': 'trex500esp.jpg', 'X7 Formula': 'x7formula.jpg', 'Gaui R5': 'r5.jpg', 'Gaui X3': 'x3.jpg'};
+    const MODEL_IMGS = {'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'Oxy 3 Tareq': 'oxy3-tareq.jpg', 'Oxy 4 Max': 'oxy4-max.jpg', 'Oxy 5 MEG': 'oxy5-meg.jpg', 'M2': 'omphobby-m2.jpg', 'Airwolf 700': 'airwolf700.jpg', 'T-Rex 700XN': 'trex700xn.jpg', 'T-Rex 700X': 'trex700x.jpg', 'T-Rex 450L': 'trex450l.jpg', 'T-Rex 500 ESP': 'trex500esp.jpg', 'X7 Formula': 'x7formula.jpg', 'Gaui R5': 'r5.jpg', 'Gaui X3': 'x3.jpg'};
 function getModelImg(n){for(const [k,v] of Object.entries(MODEL_IMGS)){if(n.includes(k))return "./images/"+v;}return "./images/hero.webp";}
 const MODELS = [
       { cls: '280', brand: 'SAB Goblin', name: 'SAB Goblin Fireball 280', mass: '0.89 kg', radius: '0.313 m', rpm: '3000–4200', img: 'images/fireball-280.jpg', isNew: true, stats: [96, 78, 95, 98], tr: 'Direct-drive 280 sınıfı ekstrem 3D roketi.', en: 'Direct-drive 280-class extreme 3D rocket.' },
@@ -1429,6 +1430,9 @@ const MODELS = [
       { cls: '400', brand: 'OMPHobby', name: 'OMPHobby M4', mass: '1.55 kg', radius: '0.425 m', rpm: '2400–3200', img: 'images/m4.jpg', stats: [93, 82, 91, 93], tr: '400 sınıfı kompakt ve güçlü 3D makine.', en: 'Compact and punchy 400-class 3D heli.' },
       { cls: '200', brand: 'OMPHobby', name: 'OMPHobby M2', mass: '0.34 kg', radius: '0.205 m', rpm: '3000–4600', img: 'images/omphobby-m2.jpg', isNew: true, stats: [92, 76, 88, 96], tr: 'Her yerde ekstrem 3D antrenman.', en: 'Extreme 3D practice anywhere.' },
       { cls: '550', brand: 'Tron', name: 'Tron 5.5', mass: '3.35 kg', radius: '0.623 m', rpm: '2000–2500', img: 'images/tron-55.jpg', isNew: true, stats: [95, 84, 94, 93], tr: 'Hafif şasi ve yüksek devir stabilitesi.', en: 'Featherlight frame & high-RPM authority.' },
+      { cls: '300', brand: 'Oxy Heli', name: 'Oxy 3 Tareq', mass: '0.64 kg', radius: '0.320 m', rpm: '3200–4500', img: 'images/oxy3-tareq.jpg', isNew: true, stats: [97, 78, 92, 95], tr: 'Tareq imzalı ultra çevik 300 sınıfı 3D canavar.', en: 'Tareq signature ultra-agile 300-class 3D beast.' },
+      { cls: '400', brand: 'Oxy Heli', name: 'Oxy 4 Max', mass: '1.12 kg', radius: '0.429 m', rpm: '2600–3500', img: 'images/oxy4-max.jpg', isNew: true, stats: [94, 83, 93, 92], tr: 'Kompakt gövdede patlayıcı 400 sınıfı 3D performans.', en: 'Explosive 400-class 3D performance in a compact frame.' },
+      { cls: '600', brand: 'Oxy Heli', name: 'Oxy 5 MEG', mass: '3.65 kg', radius: '0.677 m', rpm: '2000–2450', img: 'images/oxy5-meg.jpg', isNew: true, stats: [91, 88, 95, 90], tr: 'Yüksek hassasiyetli ve dengeli 600 sınıfı 3D platform.', en: 'High-precision and balanced 600-class 3D platform.' },
       { cls: '700', brand: 'Align', name: 'Align Airwolf 700', mass: '7.60 kg', radius: '0.783 m', rpm: '1100–2480', img: 'images/airwolf700.jpg', isNew: true, stats: [78, 96, 80, 74], tr: 'Ağır gövdeli, pürüzsüz scale 700 sınıfı efsane.', en: 'Heavy fuselage, smooth scale 700-class legend.' },
       { cls: '700', brand: 'Align', name: 'Align T-Rex 700X', mass: '5.35 kg', radius: '0.785 m', rpm: '1850–2300', img: 'images/trex700x.jpg', isNew: true, stats: [93, 87, 92, 91], tr: 'Klasik 700 sınıfı güçlü elektrikli 3D platformu.', en: 'Classic 700-class electric 3D powerhouse.' },
       { cls: '700', brand: 'Align', name: 'Align T-Rex 700XN', mass: '5.45 kg', radius: '0.785 m', rpm: '1800–2200', img: 'images/trex700xn.jpg', isNew: true, stats: [90, 89, 89, 87], tr: 'Nitro karakterli 700 sınıfı akrobasi makinesi.', en: 'Nitro-powered 700-class aerobatic machine.' },
@@ -1451,7 +1455,7 @@ const MODELS = [
         heroTitle: 'Gerçekçi 3D Helikopter<br/>Fiziğiyle Sınırsız Uçuş',
         heroSub: 'Mikro 200 sınıfından 700 yarış makinelerine kadar 22 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.',
         ctaLauncher: 'Launcher İndir', ctaVideo: '▶ Demo Videoyu İzle',
-        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '22 Model', st3: '200 / 280 / 400 / 550 / 700 Sınıfı', st4: 'Tüm RC Kumandalar',
+        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '25 Model', st3: '200 / 280 / 400 / 550 / 700 Sınıfı', st4: 'Tüm RC Kumandalar',
         hangarEye: 'FİLO & HANGAR', hangarTitle: '22 Profesyonel 3D Model',
         hangarDesc: 'Sınıf veya üreticiye göre filtreleyin. Detaylı teknik şartname ve uçuş karakteristiği için herhangi bir karta tıklayın.',
         lblClsFilter: 'Sınıf:', lblBrandFilter: 'Marka:', fAll: 'Tümü',
@@ -1465,10 +1469,10 @@ const MODELS = [
         sysEye: 'TEKNİK DETAYLAR', sysTitle: 'Sistem, Kumandalar & v1.4.6',
         tRec: 'Önerilen Sistem', tMin: 'Minimum Sistem', tRadio: 'Uyumlu Kumandalar', tLog: 'Sürüm Notları (v1.4.6)',
         sOS: 'İşletim Sistemi', sCPU: 'İşlemci', sRAM: 'Bellek', sGPU: 'Ekran Kartı', sStore: 'Depolama',
-        cl1: '<strong>Align T-Rex 500 ESP</strong> hangara eklendi — 2.15 kg kalkış ağırlığı, 0.470m ana rotor yarıçapı ve 2200–2800 RPM.',
-        cl2: '<strong>Gaui X7 Formula</strong>, <strong>Gaui R5</strong> ve <strong>Gaui X3</strong> modelleri hangar filosuna dahil edildi.',
-        cl3: 'Marka filtrelerine <strong>Gaui</strong> eklendi ve toplam hangar sayısı <strong>22 Model</strong> olarak güncellendi.',
-        cl4: 'Yeni eklenen 4 model için beyaz arka planlı stüdyo görselleri ve model kartları senkronize edildi.',
+        cl1: '<strong>Oxy 3 Tareq</strong>, <strong>Oxy 4 Max</strong> ve <strong>Oxy 5 MEG</strong> hangara eklendi.',
+        cl2: '<strong>Oxy Heli</strong> markası ve özel marka logosu (<code>oxyheli.svg</code>) sisteme dahil edildi.',
+        cl3: 'Marka filtrelerine <strong>Oxy Heli</strong> eklendi ve toplam hangar sayısı <strong>25 Model</strong> olarak güncellendi.',
+        cl4: 'Yeni eklenen 3 Oxy modeli için beyaz arka planlı 3D stüdyo görselleri ve detay kartları senkronize edildi.',
         footTag: 'Yeni Nesil 3D RC Helikopter Simülatörü · v1.4.6',
         lblMass: 'Ağırlık', lblRadius: 'Ana Rotor Yarıçapı', lblRpm: 'Önerilen RPM', lblBrand: 'Üretici',
         cAgility: '3D Çeviklik', cStab: 'Denge & Stabilite', cPtw: 'Güç / Ağırlık', cResp: 'Devir Tepkisi',
@@ -1480,7 +1484,7 @@ const MODELS = [
         heroTitle: 'Limitless Flight With<br/>Realistic 3D Heli Physics',
         heroSub: '22 precision-modeled aircraft from nimble 200 micros to 700 competition machines, 360° panoramic fields, and plug-and-play USB RC transmitter support.',
         ctaLauncher: 'Download Launcher', ctaVideo: '▶ Watch Demo Video',
-        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '22 Models', st3: '200 / 280 / 400 / 550 / 700 Class', st4: 'All RC Transmitters',
+        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '25 Models', st3: '200 / 280 / 400 / 550 / 700 Class', st4: 'All RC Transmitters',
         hangarEye: 'FLEET & HANGAR', hangarTitle: '22 Professional 3D Models',
         hangarDesc: 'Filter by class or manufacturer. Click any card for full technical specifications and flight characteristics.',
         lblClsFilter: 'Class:', lblBrandFilter: 'Brand:', fAll: 'All',
@@ -1494,10 +1498,10 @@ const MODELS = [
         sysEye: 'TECHNICAL DETAILS', sysTitle: 'System, Radios & v1.4.6',
         tRec: 'Recommended', tMin: 'Minimum', tRadio: 'Compatible Radios', tLog: 'Changelog (v1.4.6)',
         sOS: 'OS', sCPU: 'CPU', sRAM: 'RAM', sGPU: 'GPU', sStore: 'Storage',
-        cl1: 'Added <strong>Align T-Rex 500 ESP</strong> — 2.15 kg takeoff mass, 0.470m main rotor radius, and 2200–2800 RPM.',
-        cl2: 'Added <strong>Gaui X7 Formula</strong>, <strong>Gaui R5</strong>, and <strong>Gaui X3</strong> to the fleet.',
-        cl3: 'Introduced the <strong>Gaui</strong> brand filter and updated hangar total to <strong>22 Models</strong>.',
-        cl4: 'Synced white-background studio renders and spec cards for all 4 newly added models.',
+        cl1: 'Added <strong>Oxy 3 Tareq</strong>, <strong>Oxy 4 Max</strong>, and <strong>Oxy 5 MEG</strong> to the hangar.',
+        cl2: 'Integrated the <strong>Oxy Heli</strong> brand and custom brand logo (<code>oxyheli.svg</code>).',
+        cl3: 'Introduced the <strong>Oxy Heli</strong> brand filter and updated hangar total to <strong>25 Models</strong>.',
+        cl4: 'Synced white-background 3D studio thumbnails and detail cards for all 3 new Oxy models.',
         footTag: 'Next-Gen 3D RC Helicopter Simulator · v1.4.6',
         lblMass: 'Mass', lblRadius: 'Main Rotor Radius', lblRpm: 'Recommended RPM', lblBrand: 'Manufacturer',
         cAgility: '3D Agility', cStab: 'Stability', cPtw: 'Power-to-Weight', cResp: 'Head Speed Response',
