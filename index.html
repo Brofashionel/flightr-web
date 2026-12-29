@@ -455,7 +455,7 @@
     }
 
     /* =====================================================================
-       3. INTERACTIVE 3D HANGAR (42 MODELS + DUAL FILTERS)
+       3. INTERACTIVE 3D HANGAR (53 MODELS + DUAL FILTERS)
        ===================================================================== */
     .filters-wrap {
       display: flex;
@@ -1019,7 +1019,8 @@
       .char-row { grid-template-columns: 120px 1fr 38px; }
       .hero { padding-top: 110px; }
     }
-  </style>
+  .filter-btn.has-logo { display: inline-flex; align-items: center; justify-content: center; padding: 6px 14px; min-height: 32px; } .brand-logo-svg { height: 15px; width: auto; max-width: 72px; object-fit: contain; display: block; filter: brightness(0) invert(1); opacity: 0.72; transition: opacity 0.2s, transform 0.2s; } .filter-btn.has-logo:hover .brand-logo-svg, .filter-btn.has-logo.active .brand-logo-svg { opacity: 1; }
+</style>
 <style>
 /* === MOBIL UYUMLULUK (Responsive) === */
 html, body {
@@ -1156,7 +1157,7 @@ img, video, iframe {
         <h1 data-i18n="heroTitle">Gerçekçi 3D Helikopter<br/>Fiziğiyle Sınırsız Uçuş</h1>
 
         <p class="lead" data-i18n="heroSub">
-          Mikro 200 sınıfından 700 yarış makinelerine kadar 42 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.
+          Mikro 200 sınıfından 700 yarış makinelerine kadar 53 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.
         </p>
 
         <div class="hero-ctas">
@@ -1174,8 +1175,8 @@ img, video, iframe {
             <div class="stat-lbl" data-i18n="st2">Akıcı 3D Fizik</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val" data-i18n="st3Val">42 Model</div>
-            <div class="stat-lbl" data-i18n="st3">8 Farklı Marka</div>
+            <div class="stat-val" data-i18n="st3Val">53 Model</div>
+            <div class="stat-lbl" data-i18n="st3">13 Farklı Marka</div>
           </div>
           <div class="stat-card">
             <div class="stat-val">USB P&amp;P</div>
@@ -1190,7 +1191,7 @@ img, video, iframe {
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow" data-i18n="hangarEye">FİLO &amp; HANGAR</span>
-          <h2 data-i18n="hangarTitle">42 Profesyonel 3D Model</h2>
+          <h2 data-i18n="hangarTitle">53 Profesyonel 3D Model</h2>
           <p data-i18n="hangarDesc">Markaya göre filtreleyin. Detaylı teknik şartname ve uçuş karakteristiği için herhangi bir karta tıklayın.</p>
         </div>
 
@@ -1198,14 +1199,19 @@ img, video, iframe {
           <div class="filter-group" id="brandFilters">
             <span class="filter-label" data-i18n="lblBrandFilter">Marka:</span>
             <button class="filter-btn active" onclick="setBrandFilter(this, 'all')" data-i18n="fAll">Tümü</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'SAB Goblin')">SAB Goblin</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'XLPower')">XLPower</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'Align')">Align</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'Goosky')">Goosky</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'OMPHobby')">OMPHobby</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'Tron')">Tron</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'Gaui')">Gaui</button>
-            <button class="filter-btn" onclick="setBrandFilter(this, 'Oxy Heli')">Oxy Heli</button>
+            <button class="filter-btn has-logo" title="SAB Goblin" aria-label="SAB Goblin" onclick="setBrandFilter(this, 'SAB Goblin')"><img src="images/brands/goblin.svg" alt="SAB Goblin" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="XLPower" aria-label="XLPower" onclick="setBrandFilter(this, 'XLPower')"><img src="images/brands/xlpower.svg" alt="XLPower" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Align" aria-label="Align" onclick="setBrandFilter(this, 'Align')"><img src="images/brands/align.svg" alt="Align" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Goosky" aria-label="Goosky" onclick="setBrandFilter(this, 'Goosky')"><img src="images/brands/goosky.svg" alt="Goosky" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="OMPHobby" aria-label="OMPHobby" onclick="setBrandFilter(this, 'OMPHobby')"><img src="images/brands/omphobby.svg" alt="OMPHobby" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Tron" aria-label="Tron" onclick="setBrandFilter(this, 'Tron')"><img src="images/brands/tron.svg" alt="Tron" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Gaui" aria-label="Gaui" onclick="setBrandFilter(this, 'Gaui')"><img src="images/brands/gaui.svg" alt="Gaui" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Oxy Heli" aria-label="Oxy Heli" onclick="setBrandFilter(this, 'Oxy Heli')"><img src="images/brands/oxyheli.svg" alt="Oxy Heli" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Agile" aria-label="Agile" onclick="setBrandFilter(this, 'Agile')"><img src="images/brands/agile.svg" alt="Agile" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Blade" aria-label="Blade" onclick="setBrandFilter(this, 'Blade')"><img src="images/brands/blade.svg" alt="Blade" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="JR Propo" aria-label="JR Propo" onclick="setBrandFilter(this, 'JR Propo')"><img src="images/brands/jrpropo.svg" alt="JR Propo" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="Mikado" aria-label="Mikado" onclick="setBrandFilter(this, 'Mikado')"><img src="images/brands/mikado.svg" alt="Mikado" class="brand-logo-svg"></button>
+            <button class="filter-btn has-logo" title="SOXOS" aria-label="SOXOS" onclick="setBrandFilter(this, 'SOXOS')"><img src="images/brands/soxos.svg" alt="SOXOS" class="brand-logo-svg"></button>
           </div>
         </div>
 
@@ -1320,9 +1326,9 @@ img, video, iframe {
         <div id="tabLog" class="tab-panel">
           <ul class="timeline">
             <li data-i18n="cl1"><strong>17 yeni 3D model</strong> hangara eklendi: SAB Goblin (Black Thunder, Black Thunder Nitro, 380, 570, 570 Nitro, 700, Havoc KSE, Kraken 580, Kraken 580 Nitro), Align (T-Rex 450 Pro DFC, 500L Dominator, 650X, 700X Pro DFC, 800 Pro DFC), XLPower Specter 700 Nitro, Goosky RS7 ve Gaui NX7.</li>
-            <li data-i18n="cl2">Toplam hangar sayısı <strong>42 profesyonel modele</strong> çıkarıldı ve tüm sayaçlar (TR/EN) senkronize edildi.</li>
+            <li data-i18n="cl2">Toplam hangar sayısı <strong>53 profesyonel modele</strong> çıkarıldı ve tüm sayaçlar (TR/EN) senkronize edildi.</li>
             <li data-i18n="cl3">Nitro ve Pro DFC varyantları için kart/detay görsel eşleştirme sistemi (<code>getModelImg</code>) tam eşleşme ve en uzun isim önceliğiyle düzeltildi.</li>
-            <li data-i18n="cl4">Hangar filtreleme arayüzü sadeleştirildi; sınıf filtresi kaldırılarak yalnızca <strong>8 markalık</strong> hızlı marka filtresi bırakıldı.</li>
+            <li data-i18n="cl4">Hangar filtreleme arayüzü sadeleştirildi; sınıf filtresi kaldırılarak yalnızca <strong>13 markalık</strong> hızlı marka filtresi bırakıldı.</li>
           </ul>
         </div>
       </div>
@@ -1402,9 +1408,9 @@ img, video, iframe {
 
   <script>
     // =====================================================================
-    // 1. ALL 42 MODELS DATABASE
+    // 1. ALL 53 MODELS DATABASE
     // =====================================================================
-    const MODEL_IMGS = {'Goosky RS7 Ultra': 'rs7-ultra.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'Oxy 3 Tareq': 'oxy3-tareq.jpg', 'Oxy 4 Max': 'oxy4-max.jpg', 'Oxy 5 MEG': 'oxy5-meg.jpg', 'M2': 'omphobby-m2.jpg', 'Airwolf 700': 'airwolf700.jpg', 'T-Rex 700XN': 'trex700xn.jpg', 'T-Rex 700X': 'trex700x.jpg', 'T-Rex 450L': 'trex450l.jpg', 'T-Rex 500 ESP': 'trex500esp.jpg', 'X7 Formula': 'x7formula.jpg', 'Gaui R5': 'r5.jpg', 'Gaui X3': 'x3.jpg', 'SAB Goblin Black Thunder': 'black-thunder.jpg', 'SAB Goblin Black Thunder Nitro': 'black-thunder-nitro.jpg', 'Gaui NX7': 'gaui-nx7.jpg', 'SAB Goblin 380': 'goblin-380.jpg', 'SAB Goblin 570': 'goblin-570.jpg', 'SAB Goblin 570 Nitro': 'goblin-570-nitro.jpg', 'SAB Goblin 700': 'goblin-700.jpg', 'SAB Goblin Havoc KSE': 'havoc-kse.jpg', 'SAB Goblin Kraken 580': 'kraken-580.jpg', 'SAB Goblin Kraken 580 Nitro': 'kraken-580-nitro.jpg', 'Goosky RS7': 'rs-7.jpg', 'XLPower Specter 700 Nitro': 'specter-700-nitro.jpg', 'Align T-Rex 450 Pro DFC': 'trex-450-pro-dfc.jpg', 'Align T-Rex 500L Dominator': 'trex-500l-dominator.jpg', 'Align T-Rex 650X': 'trex-650x.jpg', 'Align T-Rex 700X Pro DFC': 'trex-700x-pro-dfc.jpg', 'Align T-Rex 800 Pro DFC': 'trex-800-pro-dfc.jpg'};
+    const MODEL_IMGS = {'Goosky RS7 Ultra': 'rs7-ultra.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'Fireball 280': 'fireball-280.jpg', 'Raw 700': 'raw700.jpg', 'Kraken Nitro': 'kraken-nitro.jpg', 'ilGoblin': 'ilgoblin700.jpg', 'Specter 700': 'specter-v2.jpg', 'Stratos 700': 'stratos700.jpg', 'RS7 Ultra': 'rs7-ultra.jpg', 'M7R': 'm7r.jpg', 'M7': 'm7.jpg', 'Nimbus 550': 'nimbus-550.jpg', 'Tron 5.5': 'tron-55.jpg', 'Agile 5.5': 'agile-55.jpg', 'Agile 7.0': 'agile-70.jpg', 'Blade 550X': 'blade-550x.jpg', 'Blade 600X': 'blade-600x.jpg', 'Forza 700': 'forza-700.jpg', 'Logo 700': 'logo-700.jpg', 'Protos 380': 'protos-380.jpg', 'Protos 700 Evo V2': 'protos-700-evo-v2.jpg', 'Protos Nitro': 'protos-700-nitro.jpg', 'Protos 700 V2': 'protos-700-v2.jpg', 'Strike 7': 'strike-7.jpg', 'M4': 'm4.jpg', 'S2': 'goosky-s2.jpg', 'Oxy 3 Tareq': 'oxy3-tareq.jpg', 'Oxy 4 Max': 'oxy4-max.jpg', 'Oxy 5 MEG': 'oxy5-meg.jpg', 'M2': 'omphobby-m2.jpg', 'Airwolf 700': 'airwolf700.jpg', 'T-Rex 700XN': 'trex700xn.jpg', 'T-Rex 700X': 'trex700x.jpg', 'T-Rex 450L': 'trex450l.jpg', 'T-Rex 500 ESP': 'trex500esp.jpg', 'X7 Formula': 'x7formula.jpg', 'Gaui R5': 'r5.jpg', 'Gaui X3': 'x3.jpg', 'SAB Goblin Black Thunder': 'black-thunder.jpg', 'SAB Goblin Black Thunder Nitro': 'black-thunder-nitro.jpg', 'Gaui NX7': 'gaui-nx7.jpg', 'SAB Goblin 380': 'goblin-380.jpg', 'SAB Goblin 570': 'goblin-570.jpg', 'SAB Goblin 570 Nitro': 'goblin-570-nitro.jpg', 'SAB Goblin 700': 'goblin-700.jpg', 'SAB Goblin Havoc KSE': 'havoc-kse.jpg', 'SAB Goblin Kraken 580': 'kraken-580.jpg', 'SAB Goblin Kraken 580 Nitro': 'kraken-580-nitro.jpg', 'Goosky RS7': 'rs-7.jpg', 'XLPower Specter 700 Nitro': 'specter-700-nitro.jpg', 'Align T-Rex 450 Pro DFC': 'trex-450-pro-dfc.jpg', 'Align T-Rex 500L Dominator': 'trex-500l-dominator.jpg', 'Align T-Rex 650X': 'trex-650x.jpg', 'Align T-Rex 700X Pro DFC': 'trex-700x-pro-dfc.jpg', 'Align T-Rex 800 Pro DFC': 'trex-800-pro-dfc.jpg'};
 function getModelImg(n){if(MODEL_IMGS[n])return "./images/"+MODEL_IMGS[n];for(const [k,v] of Object.entries(MODEL_IMGS).sort((a,b)=>b[0].length-a[0].length)){if(n.includes(k))return "./images/"+v;}return "./images/hero.webp";}
 const MODELS = [
       { cls: '280', brand: 'SAB Goblin', name: 'SAB Goblin Fireball 280', mass: '0.89 kg', radius: '0.313 m', rpm: '3000–4200', img: 'images/fireball-280.jpg', isNew: true, stats: [96, 78, 95, 98], tr: 'Direct-drive 280 sınıfı ekstrem 3D roketi.', en: 'Direct-drive 280-class extreme 3D rocket.' },
@@ -1421,6 +1427,17 @@ const MODELS = [
       { cls: '400', brand: 'OMPHobby', name: 'OMPHobby M4', mass: '1.55 kg', radius: '0.425 m', rpm: '2400–3200', img: 'images/m4.jpg', stats: [93, 82, 91, 93], tr: '400 sınıfı kompakt ve güçlü 3D makine.', en: 'Compact and punchy 400-class 3D heli.' },
       { cls: '200', brand: 'OMPHobby', name: 'OMPHobby M2', mass: '0.34 kg', radius: '0.205 m', rpm: '3000–4600', img: 'images/omphobby-m2.jpg', isNew: true, stats: [92, 76, 88, 96], tr: 'Her yerde ekstrem 3D antrenman.', en: 'Extreme 3D practice anywhere.' },
       { cls: '550', brand: 'Tron', name: 'Tron 5.5', mass: '3.35 kg', radius: '0.623 m', rpm: '2000–2500', img: 'images/tron-55.jpg', isNew: true, stats: [95, 84, 94, 93], tr: 'Hafif şasi ve yüksek devir stabilitesi.', en: 'Featherlight frame & high-RPM authority.' },
+      { cls: '550', brand: 'Agile', name: 'Agile 5.5', mass: '3.30 kg', radius: '0.625 m', rpm: '2000-2500', img: 'images/agile-55.jpg', isNew: true, stats: [94, 84, 92, 93], tr: '550 sinifi dengeli ve hizli 3D performans.', en: 'Balanced and fast 550-class 3D performance.' },
+      { cls: '700', brand: 'Agile', name: 'Agile 7.0', mass: '5.10 kg', radius: '0.785 m', rpm: '1800-2250', img: 'images/agile-70.jpg', isNew: true, stats: [95, 91, 92, 90], tr: 'Keskin tepkili tam boy 700 3D helikopter.', en: 'Crisp full-size 700 3D helicopter.' },
+      { cls: '550', brand: 'Blade', name: 'Blade 550X', mass: '3.25 kg', radius: '0.620 m', rpm: '2100-2550', img: 'images/blade-550x.jpg', isNew: true, stats: [93, 82, 91, 94], tr: 'Klasik 550X cevikligi ve hafif govde.', en: 'Classic 550X agility with a light airframe.' },
+      { cls: '600', brand: 'Blade', name: 'Blade 600X', mass: '3.95 kg', radius: '0.685 m', rpm: '1950-2350', img: 'images/blade-600x.jpg', isNew: true, stats: [94, 87, 92, 92], tr: '600 sinifi stabil ve guclu akrobasi.', en: 'Stable and powerful 600-class aerobatics.' },
+      { cls: '700', brand: 'JR Propo', name: 'Forza 700', mass: '5.15 kg', radius: '0.785 m', rpm: '1800-2250', img: 'images/forza-700.jpg', isNew: true, stats: [95, 92, 93, 90], tr: 'Hassas Japon muhendisligi ve puruzsuz ucus.', en: 'Precision Japanese engineering and smooth flight.' },
+      { cls: '700', brand: 'Mikado', name: 'Logo 700', mass: '5.20 kg', radius: '0.795 m', rpm: '1750-2200', img: 'images/logo-700.jpg', isNew: true, stats: [96, 94, 95, 89], tr: 'Dusuk agirlik ve efsanevi Logo stabilitesi.', en: 'Low weight and legendary Logo stability.' },
+      { cls: '380', brand: 'XLPower', name: 'Protos 380', mass: '1.12 kg', radius: '0.435 m', rpm: '2700-3400', img: 'images/protos-380.jpg', isNew: true, stats: [93, 78, 90, 96], tr: 'Kompakt, sessiz ve patlayici 380 kayisli tahrik.', en: 'Compact, quiet, and explosive 380 belt drive.' },
+      { cls: '700', brand: 'XLPower', name: 'Protos 700 Evo V2', mass: '5.05 kg', radius: '0.785 m', rpm: '1800-2300', img: 'images/protos-700-evo-v2.jpg', isNew: true, stats: [97, 93, 94, 92], tr: 'Yuksek guc-agirlik oranli yarisma 700 modeli.', en: 'High power-to-weight competition 700 model.' },
+      { cls: '700', brand: 'XLPower', name: 'Protos Nitro', mass: '4.85 kg', radius: '0.785 m', rpm: '1850-2250', img: 'images/protos-700-nitro.jpg', isNew: true, stats: [95, 91, 92, 90], tr: 'Gercekci nitro sesi ve klasik 700 dinamigi.', en: 'Authentic nitro sound and classic 700 dynamics.' },
+      { cls: '700', brand: 'XLPower', name: 'Protos 700 V2', mass: '5.00 kg', radius: '0.785 m', rpm: '1800-2300', img: 'images/protos-700-v2.jpg', isNew: true, stats: [96, 92, 94, 91], tr: 'Hafif kayisli sasi ve keskin 3D kontrol.', en: 'Lightweight belt-driven frame & crisp 3D control.' },
+      { cls: '700', brand: 'SOXOS', name: 'Strike 7', mass: '5.18 kg', radius: '0.785 m', rpm: '1800-2250', img: 'images/strike-7.jpg', isNew: true, stats: [95, 92, 93, 91], tr: 'Agresif tasarim ve yuksek devir otoritesi.', en: 'Aggressive design and high-RPM authority.' },
       { cls: '300', brand: 'Oxy Heli', name: 'Oxy 3 Tareq', mass: '0.64 kg', radius: '0.320 m', rpm: '3200–4500', img: 'images/oxy3-tareq.jpg', isNew: true, stats: [97, 78, 92, 95], tr: 'Tareq imzalı ultra çevik 300 sınıfı 3D canavar.', en: 'Tareq signature ultra-agile 300-class 3D beast.' },
       { cls: '400', brand: 'Oxy Heli', name: 'Oxy 4 Max', mass: '1.12 kg', radius: '0.429 m', rpm: '2600–3500', img: 'images/oxy4-max.jpg', isNew: true, stats: [94, 83, 93, 92], tr: 'Kompakt gövdede patlayıcı 400 sınıfı 3D performans.', en: 'Explosive 400-class 3D performance in a compact frame.' },
       { cls: '600', brand: 'Oxy Heli', name: 'Oxy 5 MEG', mass: '3.65 kg', radius: '0.677 m', rpm: '2000–2450', img: 'images/oxy5-meg.jpg', isNew: true, stats: [91, 88, 95, 90], tr: 'Yüksek hassasiyetli ve dengeli 600 sınıfı 3D platform.', en: 'High-precision and balanced 600-class 3D platform.' },
@@ -1461,10 +1478,10 @@ const MODELS = [
         navHangar: 'Hangar', navPhysics: 'Fizik', navFields: 'Sahalar', navSystem: 'Sistem', navChangelog: 'Sürüm Notları', navAuth: 'Pilot Girişi / Kayıt', licBadge: 'ÖMÜR BOYU ÇOKLU LİSANS', oldPrice: '₺1.000', priceVal: '₺750', licDesc: 'Tüm helikopterler, tüm sahalar, tek seferlik ödeme ve ücretsiz güncellemeler.', licBtn: 'Lisans Satın Al', licNote: 'Ödeme ekranında sitedeki e-posta adresinizi girin; lisansınız otomatik tanımlansın.', 
         heroKicker: 'SÜRÜM V1.4.6 · 1000HZ ROTOR FİZİĞİ · WINDOWS PC',
         heroTitle: 'Gerçekçi 3D Helikopter<br/>Fiziğiyle Sınırsız Uçuş',
-        heroSub: 'Mikro 200 sınıfından 700 yarış makinelerine kadar 42 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.',
+        heroSub: 'Mikro 200 sınıfından 700 yarış makinelerine kadar 53 profesyonel model, 360° panoramik uçuş sahaları ve tak-çalıştır USB RC kumanda desteğiyle tavizsiz simülasyon.',
         ctaLauncher: 'Launcher İndir', ctaVideo: '▶ Demo Videoyu İzle',
-        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '42 Model', st3: '8 Farklı Marka', st4: 'Tüm RC Kumandalar',
-        hangarEye: 'FİLO & HANGAR', hangarTitle: '42 Profesyonel 3D Model',
+        st1: 'Son Güncelleme', st2: 'Akıcı 3D Fizik', st3Val: '53 Model', st3: '13 Farklı Marka', st4: 'Tüm RC Kumandalar',
+        hangarEye: 'FİLO & HANGAR', hangarTitle: '53 Profesyonel 3D Model',
         hangarDesc: 'Markaya göre filtreleyin. Detaylı teknik şartname ve uçuş karakteristiği için herhangi bir karta tıklayın.',
         lblClsFilter: 'Sınıf:', lblBrandFilter: 'Marka:', fAll: 'Tümü',
         techEye: 'MÜHENDİSLİK & TEKNOLOJİ', techTitle: 'Gerçek Sahadaki Hissi<br/>Ekrana Taşıyan Mimari',
@@ -1477,10 +1494,10 @@ const MODELS = [
         sysEye: 'TEKNİK DETAYLAR', sysTitle: 'Sistem, Kumandalar & v1.4.6',
         tRec: 'Önerilen Sistem', tMin: 'Minimum Sistem', tRadio: 'Uyumlu Kumandalar', tLog: 'Sürüm Notları (v1.4.6)',
         sOS: 'İşletim Sistemi', sCPU: 'İşlemci', sRAM: 'Bellek', sGPU: 'Ekran Kartı', sStore: 'Depolama',
-        cl1: '<strong>17 yeni 3D model</strong> hangara eklendi: SAB Goblin (Black Thunder, Black Thunder Nitro, 380, 570, 570 Nitro, 700, Havoc KSE, Kraken 580, Kraken 580 Nitro), Align (T-Rex 450 Pro DFC, 500L Dominator, 650X, 700X Pro DFC, 800 Pro DFC), XLPower Specter 700 Nitro, Goosky RS7 ve Gaui NX7.',
-        cl2: 'Toplam hangar sayısı <strong>42 profesyonel modele</strong> çıkarıldı ve tüm sayaçlar (TR/EN) senkronize edildi.',
+        cl1: '<strong>11 yeni 3D model</strong> hangara eklendi: Agile (5.5, 7.0), Blade (550X, 600X), JR Propo Forza 700, Mikado Logo 700, XLPower (Protos 380, 700 Evo V2, Nitro, 700 V2) ve SOXOS Strike 7. Önceki güncelleme: <strong>17 yeni 3D model</strong> hangara eklendi: SAB Goblin (Black Thunder, Black Thunder Nitro, 380, 570, 570 Nitro, 700, Havoc KSE, Kraken 580, Kraken 580 Nitro), Align (T-Rex 450 Pro DFC, 500L Dominator, 650X, 700X Pro DFC, 800 Pro DFC), XLPower Specter 700 Nitro, Goosky RS7 ve Gaui NX7.',
+        cl2: 'Toplam hangar sayısı <strong>53 profesyonel modele</strong> çıkarıldı ve tüm sayaçlar (TR/EN) senkronize edildi.',
         cl3: 'Nitro ve Pro DFC varyantları için kart/detay görsel eşleştirme sistemi (<code>getModelImg</code>) tam eşleşme ve en uzun isim önceliğiyle düzeltildi.',
-        cl4: 'Hangar filtreleme arayüzü sadeleştirildi; sınıf filtresi kaldırılarak yalnızca <strong>8 markalık</strong> hızlı marka filtresi bırakıldı.',
+        cl4: 'Hangar filtreleme arayüzü sadeleştirildi; sınıf filtresi kaldırılarak yalnızca <strong>13 markalık</strong> hızlı marka filtresi bırakıldı.',
         footTag: 'Yeni Nesil 3D RC Helikopter Simülatörü · v1.4.6',
         lblMass: 'Ağırlık', lblRadius: 'Ana Rotor Yarıçapı', lblRpm: 'Önerilen RPM', lblBrand: 'Üretici',
         cAgility: '3D Çeviklik', cStab: 'Denge & Stabilite', cPtw: 'Güç / Ağırlık', cResp: 'Devir Tepkisi',
@@ -1490,10 +1507,10 @@ const MODELS = [
         navHangar: 'Hangar', navPhysics: 'Physics', navFields: 'Fields', navSystem: 'System', navChangelog: 'Changelog', navAuth: 'Pilot Login / Sign Up', licBadge: 'LIFETIME MULTI-LICENSE', oldPrice: '₺1.000', priceVal: '₺750', licDesc: 'All helicopters, all flying fields, one-time payment and free updates.', licBtn: 'Buy License', licNote: 'Enter your site email at checkout; your license will activate automatically.', 
         heroKicker: 'VERSION V1.4.6 · 1000HZ ROTOR PHYSICS · WINDOWS PC',
         heroTitle: 'Limitless Flight With<br/>Realistic 3D Heli Physics',
-        heroSub: '42 precision-modeled aircraft from nimble 200 micros to 700 competition machines, 360° panoramic fields, and plug-and-play USB RC transmitter support.',
+        heroSub: '53 precision-modeled aircraft from nimble 200 micros to 700 competition machines, 360° panoramic fields, and plug-and-play USB RC transmitter support.',
         ctaLauncher: 'Download Launcher', ctaVideo: '▶ Watch Demo Video',
-        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '42 Models', st3: '8 Different Brands', st4: 'All RC Transmitters',
-        hangarEye: 'FLEET & HANGAR', hangarTitle: '42 Professional 3D Models',
+        st1: 'Latest Update', st2: 'Smooth 3D Physics', st3Val: '53 Models', st3: '13 Different Brands', st4: 'All RC Transmitters',
+        hangarEye: 'FLEET & HANGAR', hangarTitle: '53 Professional 3D Models',
         hangarDesc: 'Filter by brand. Click any card for full technical specifications and flight characteristics.',
         lblClsFilter: 'Class:', lblBrandFilter: 'Brand:', fAll: 'All',
         techEye: 'ENGINEERING & TECH', techTitle: 'Built To Deliver Real<br/>Flying Field Feel',
@@ -1506,10 +1523,10 @@ const MODELS = [
         sysEye: 'TECHNICAL DETAILS', sysTitle: 'System, Radios & v1.4.6',
         tRec: 'Recommended', tMin: 'Minimum', tRadio: 'Compatible Radios', tLog: 'Changelog (v1.4.6)',
         sOS: 'OS', sCPU: 'CPU', sRAM: 'RAM', sGPU: 'GPU', sStore: 'Storage',
-        cl1: 'Added <strong>17 new 3D models</strong>: SAB Goblin (Black Thunder, Black Thunder Nitro, 380, 570, 570 Nitro, 700, Havoc KSE, Kraken 580, Kraken 580 Nitro), Align (T-Rex 450 Pro DFC, 500L Dominator, 650X, 700X Pro DFC, 800 Pro DFC), XLPower Specter 700 Nitro, Goosky RS7, and Gaui NX7.',
-        cl2: 'Expanded total fleet size to <strong>42 professional models</strong> and synced all TR/EN counters.',
+        cl1: 'Added <strong>11 new 3D models</strong>: Agile (5.5, 7.0), Blade (550X, 600X), JR Propo Forza 700, Mikado Logo 700, XLPower (Protos 380, 700 Evo V2, Nitro, 700 V2), and SOXOS Strike 7. Previous update: Added <strong>17 new 3D models</strong>: SAB Goblin (Black Thunder, Black Thunder Nitro, 380, 570, 570 Nitro, 700, Havoc KSE, Kraken 580, Kraken 580 Nitro), Align (T-Rex 450 Pro DFC, 500L Dominator, 650X, 700X Pro DFC, 800 Pro DFC), XLPower Specter 700 Nitro, Goosky RS7, and Gaui NX7.',
+        cl2: 'Expanded total fleet size to <strong>53 professional models</strong> and synced all TR/EN counters.',
         cl3: 'Fixed card/detail image mapping (<code>getModelImg</code>) to prioritize exact and longest-match names for Nitro and Pro DFC variants.',
-        cl4: 'Simplified the hangar filter bar by removing class filters, leaving only the <strong>8-brand</strong> quick filter.',
+        cl4: 'Simplified the hangar filter bar by removing class filters, leaving only the <strong>13-brand</strong> quick filter.',
         footTag: 'Next-Gen 3D RC Helicopter Simulator · v1.4.6',
         lblMass: 'Mass', lblRadius: 'Main Rotor Radius', lblRpm: 'Recommended RPM', lblBrand: 'Manufacturer',
         cAgility: '3D Agility', cStab: 'Stability', cPtw: 'Power-to-Weight', cResp: 'Head Speed Response',
