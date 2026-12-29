@@ -246,6 +246,7 @@
     /* =====================================================================
        2. CINEMATIC HERO WITH LIVE OSD & WIREFRAME ROTOR CANVAS
        ===================================================================== */
+    .hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;z-index:0;pointer-events:none;filter:saturate(1.05) contrast(1.05)}.hero-bg-overlay{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 65% 55% at 50% 45%,rgba(8,8,11,.18) 0%,rgba(8,8,11,.55) 75%,rgba(8,8,11,.82) 100%),linear-gradient(180deg,rgba(8,8,11,.35) 0%,rgba(8,8,11,.12) 45%,rgba(8,8,11,.72) 100%)}.hero-content{position:relative;z-index:2}
     .hero {
       position: relative;
       min-height: 100vh;
@@ -1135,6 +1136,8 @@ img, video, iframe {
   <main id="top">
     <!-- ================= 2. CINEMATIC HERO WITH LIVE OSD ================= -->
     <section class="hero">
+      <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="images/hero.webp"><source src="images/demo.mp4" type="video/mp4"></video>
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
       <canvas id="rotorCanvas" aria-hidden="true"></canvas>
 
       <div class="osd-layer" aria-hidden="true">
